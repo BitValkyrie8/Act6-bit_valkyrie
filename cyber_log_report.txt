@@ -1,0 +1,51 @@
+
+===== CYBER THREAT LOG REPORT =====
+Name: Ryza 
+Handle: bitvalkyrie
+Start Time: 2026-05-23 22:28:46.717403
+End Time: 2026-05-23 22:31:01.506095
+Duration (minutes): 2.25
+Score: 5/10
+Rating: INTERMEDIATE
+---- Threat Logs ----
+Threat: FTP Credential Sniffing
+CRITICAL: Ransomware activity suspected via
+WARNING: Multiple authentication failures for service
+-------------------
+Threat: SSH Brute Force Attack
+ALERT: Failed login attempt detected from 192.168.1.65 on port
+WARNING: Multiple authentication failures for service
+-------------------
+Threat: MySQL Data Theft
+NOTICE: Suspicious traffic pattern detected targeting port 
+ALERT: Failed login attempt detected from 192.168.1.55 on port
+-------------------
+Threat: HTTP Web Exploit
+WARNING: Multiple authentication failures for service
+ALERT: Failed login attempt detected from 192.168.1.20 on port
+-------------------
+Threat: DNS Amplification DDoS
+CRITICAL: Ransomware activity suspected via
+ALERT: Possible brute force attempt detected
+-------------------
+Threat: HTTPS Web Exploit
+ALERT: Failed login attempt detected from 192.168.1.72 on port
+WARNING: Multiple authentication failures for service
+-------------------
+Threat: POP3 Credential Sniffing
+ALERT: Possible brute force attempt detected
+ALERT: Possible brute force attempt detected
+-------------------
+Threat: Proxy Web Exploit
+NOTICE: Suspicious traffic pattern detected targeting port 
+ALERT: Failed login attempt detected from 192.168.1.85 on port
+-------------------
+Threat: SMB Ransomware Attack
+ALERT: Failed login attempt detected from 192.168.1.174 on port
+WARNING: Multiple authentication failures for service
+-------------------
+Threat: RDP Brute Force Attack
+ALERT: Failed login attempt detected from 192.168.1.129 on port
+ALERT: Failed login attempt detected from 192.168.1.82 on port
+-------------------
+===================================
